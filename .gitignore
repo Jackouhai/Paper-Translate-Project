@@ -15,9 +15,9 @@ ENV/
 .python-version
 uv.lock
 
-# OCR outputs
-ocr_output/
-result_md/
+# OCR outputs (uncomment to exclude from git)
+# ocr_output/
+# result_md/
 img/
 images/
 

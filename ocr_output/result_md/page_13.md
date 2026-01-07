@@ -1,0 +1,3 @@
+![Image 0_0](images/page_13_img_0_0.jpg)
+<|ref|>image_caption<|/ref|><|det|>[[115, 810, 881, 875]]<|/det|>
+<center>Figure 7 | In the field of financial research reports, the deep parsing mode of DeepSeek-OCR can be used to obtain structured results of charts within documents. Charts are a crucial form of data representation in finance and scientific fields, and the chart structured extraction is an indispensable capability for future OCR models. </center>
