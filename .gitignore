@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# uv
+.python-version
+uv.lock
+
+# OCR outputs
+ocr_output/
+result_md/
+img/
+images/
+
+# Logs
+*.log
+error.log
+
+# Model cache
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.pdf
+*.zip
+*.tar.gz
+
+# Temporary
+tmp/
+temp/
